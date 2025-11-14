@@ -1,0 +1,25 @@
+Début
+    Lire caractère
+    longueur ← 0
+    mots ← 1
+    voyelles ← 0
+
+    TantQue caractère ≠ '.'
+        longueur ← longueur + 1
+
+        Si caractère = ' ' Alors
+            mots ← mots + 1
+        FinSi
+
+        Si caractère est dans {a, e, i, o, u, A, E, I, O, U} Alors
+            voyelles ← voyelles + 1
+        FinSi
+
+        Lire caractère
+    FinTantQue
+
+    Afficher "Longueur :", longueur
+    Afficher "Nombre de mots :", mots
+    Afficher "Nombr de voyelles :", voyelles
+Fin
+
